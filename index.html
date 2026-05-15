@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jang-gwan-2-a-la.github.io/bingo/">
+    <meta property="og:title" content="준비된 교육전문가 장관호 교육감 예비후보 정책공약 빙고">
+    <meta property="og:description" content="광주·전남 교육 바꿀 16가지 약속을 확인하세요!">
+    <meta property="og:image" content="https://jang-gwan-2-a-la.github.io/bingo/images/main.png">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교사를 위한 든든한 변화</title>
+    <style>
+        body { margin: 0; padding: 0; display: flex; justify-content: center; background: #fff; }
+        .container { width: 100%; max-width: 1200px; position: relative; }
+        img { width: 100%; height: auto; display: block; border: 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="images/main.jpg" usemap="#image-map" id="bingo-image">
+
+<map name="image-map">
+    <area target="_self" alt="공약1" href="view.html?id=1" coords="51,529,393,788" shape="rect">
+    <area target="_self" alt="공약2" href="view.html?id=2" coords="416,527,751,788" shape="rect">
+    <area target="_self" alt="공약3" href="view.html?id=3" coords="772,526,1117,790" shape="rect">
+    <area target="_self" alt="공약4" href="view.html?id=4" coords="47,809,393,1054" shape="rect">
+    <area target="_self" alt="공약5" href="view.html?id=5" coords="414,807,752,1052" shape="rect">
+    <area target="_self" alt="공약6" href="view.html?id=6" coords="774,809,1119,1052" shape="rect">
+    <area target="_self" alt="공약7" href="view.html?id=7" coords="47,1071,395,1310" shape="rect">
+    <area target="_self" alt="공약8" href="view.html?id=8" coords="418,1068,751,1307" shape="rect">
+    <area target="_self" alt="공약9" href="view.html?id=9" coords="775,1071,1114,1314" shape="rect">
+</map>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"></script>
+<script>
+    // 이미지가 완전히 로드된 후(onload)에 리사이징을 실행합니다.
+    window.onload = function() {
+        imageMapResize();
+    };
+</script>
+
+<script>
+    // 통계 API 주소도 깃허브 주소로 맞췄습니다.
+    const currentUrl = window.location.href;
+    const gateWay = `https://hits.seeyoufarm.com/api/count/incr/badge.json?url=${encodeURIComponent(currentUrl)}&count_bg=%23000000&title_bg=%23000000&title=visits&edge_flat=false`;
+
+    fetch(gateWay)
+        .then(response => response.json())
+        .then(data => {
+            console.log("📊 누적 방문자 수: " + data.count + "명");
+        })
+        .catch(err => console.log("통계 서비스 연결 중..."));
+</script>
+
+</body>
+</html>
